@@ -1,0 +1,64 @@
+html {
+    font-size: 16px;
+    font-family: "Libre Baskerville", serif;
+    background-color: #f9f5f0;
+    color: #45171d;
+}
+
+.container {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+h1 {
+    font-size: 2rem;
+    
+}
+
+main {
+    display:flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+article {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+article h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+article .info {
+    font-style: italic;
+}
+
+article .plot {
+  margin: 1rem 0;
+  line-height: 1.25rem;
+}
+
+
+footer {
+    border-top: 1px solid black;
+    padding-top: 1rem;
+}
+
+
+footer p {
+    font-style: italic;
+    text-align: right;
+}
+
+@media (max-width: 399px) {
+    .plot {
+        display:none;
+    }
+}
